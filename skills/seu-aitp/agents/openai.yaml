@@ -1,0 +1,4 @@
+interface:
+  display_name: "东南大学科维德 AITP 实验部署"
+  short_description: "检查 Notebook 和 NPU，部署数据与代码，提交任务流并复核模型和训练结果"
+  default_prompt: "使用 $seu-aitp 核对当前实例和存储，按本项目要求部署实验，训练后分别验证模型产物和平台状态。"
